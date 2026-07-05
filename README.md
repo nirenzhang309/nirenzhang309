@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Xinyi Zhang 👋
 
-<!--
-**nirenzhang309/nirenzhang309** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Master of Clinical Research, Monash University
 
-Here are some ideas to get you started:
+📍 Melbourne, Australia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am passionate about clinical research, clinical trials, and healthcare data analysis.
+
+My background combines:
+
+- Clinical Research
+- Pharmacy
+- Medical Affairs
+- Data Analytics
+
+I enjoy working with clinical data, research methodology, and evidence-based healthcare.
+
+---
+
+## Skills
+
+- Clinical Research
+- Good Clinical Practice (GCP)
+- R
+- SPSS
+- Stata
+- Excel
+- Systematic Review
+- Clinical Trial Coordination
+- Data Analysis
+
+---
+
+## Current Projects
+
+- Clinical Trial Data Analysis
+- ASPREE Secondary Data Analysis
+- Deloitte Data Analytics (Forage)
+
+---
+
+## Contact
+
+📍 Melbourne, Australia
+
+Thanks for visiting my GitHub!
